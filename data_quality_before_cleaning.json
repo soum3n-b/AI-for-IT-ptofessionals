@@ -1,0 +1,13 @@
+{
+  "original_rows": 35717,
+  "unique_parking_locations": 30,
+  "missing_car_park_id": 0,
+  "invalid_or_missing_capacity": 0,
+  "invalid_or_missing_occupancy": 0,
+  "invalid_or_missing_timestamps": 0,
+  "exact_duplicate_rows": 216,
+  "duplicate_location_timestamps": 216,
+  "capacity_nonpositive": 0,
+  "occupancy_negative": 12,
+  "occupancy_exceeds_capacity": 373
+}
