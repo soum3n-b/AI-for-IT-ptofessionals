@@ -1,0 +1,37 @@
+{
+  "data_source": "UCI Parking Birmingham dataset (2016), user-executed Practical 1 evidence ZIP",
+  "forecast_target": "Approx. 1-hour-ahead occupied spaces (same location)",
+  "required_input": "Observed current occupancy, capacity, site ID, and timestamp-derived inputs",
+  "features": [
+    "SystemCodeNumber",
+    "Capacity",
+    "hour",
+    "day_of_week",
+    "month",
+    "Occupancy"
+  ],
+  "target": "target_occupancy_1h",
+  "status_threshold": 0.9,
+  "train_rows": 22004,
+  "validation_rows": 3900,
+  "test_rows": 4564,
+  "selection_metric": "Chronological validation MAE",
+  "selected_model": "Random Forest",
+  "model_names": [
+    "Linear Regression",
+    "Random Forest",
+    "Gradient Boosting"
+  ],
+  "sklearn_version": "1.8.0",
+  "python_version": "3.13.5",
+  "splits": {
+    "validation_start": "2016-11-27 08:02:24",
+    "test_start": "2016-12-08 12:25:24"
+  },
+  "cautions": [
+    "Historic UK data; no live occupancy service",
+    "SHAP model contributions are not causal",
+    "Model forecasts require actual current occupancy at input time",
+    "A test-set location may be unseen in model training"
+  ]
+}
